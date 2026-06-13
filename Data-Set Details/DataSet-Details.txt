@@ -1,0 +1,39 @@
+Name:   H-A-R_UCL
+
+Training data shape: (7352, 561)
+Training labels shape: (7352, 1)
+
+Actions Performed:
+
+1) Data Cleaning
+Total missing values in training data: 0
+Number of duplicate rows: 0
+Capping outliers...
+Outliers capped.
+
+2) Feature Engineering
+Standardizing features...
+Identifying highly correlated features (>0.95)...
+Dropping 380 correlated features.
+Shape after correlation selection: (7352, 181)
+
+3) PCA Applying
+PCA reduced features from 561 to 94 components.
+One-Hot Encoding Target...
+One-Hot Encoded Target Shape: (7352, 6)
+
+Test Data:
+
+Test data shape: (2947, 561)
+Test labels shape: (2947, 1)
+Number of duplicate rows in test data: 0
+Capping outliers...
+Outliers capped in test data.
+Test data standardized.
+Selected features from test set shape: (2947, 181)
+PCA transformed test data shape: (2947, 94)
+One-Hot Encoded test target shape: (2947, 6)
+
+Top 10 features correlated with Activity: 
+
+['tBodyAccJerk-entropy()-X', 'tBodyAcc-std()-Y', 'tBodyGyro-std()-Z', 'tBodyAcc-std()-Z', 'tBodyAcc-entropy()-Y', 'tBodyGyro-std()-Y', 'tBodyAcc-max()-Z', 'tBodyGyro-max()-Z', 'tBodyGyro-std()-X', 'tBodyAccMag-min()']

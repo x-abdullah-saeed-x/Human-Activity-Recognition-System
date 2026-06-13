@@ -1,0 +1,26 @@
+Evaluation metries for my Logistic Regression Model
+
+
+Accuracy: 0.9036308109942314
+
+Confusion Matrix:
+ [[484   3   9   0   0   0]
+ [ 29 406  35   0   1   0]
+ [  9  17 389   0   5   0]
+ [  0   2   0 431  51   7]
+ [  0   0   0  45 486   1]
+ [  0   0   0  50  20 467]]
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           1       0.93      0.98      0.95       496
+           2       0.95      0.86      0.90       471
+           3       0.90      0.93      0.91       420
+           4       0.82      0.88      0.85       491
+           5       0.86      0.91      0.89       532
+           6       0.98      0.87      0.92       537
+
+    accuracy                           0.90      2947
+   macro avg       0.91      0.90      0.90      2947
+weighted avg       0.91      0.90      0.90      2947
